@@ -3,7 +3,7 @@
 [Update]
 Name = Nebula Client 1.6.4
 ProductVersion = 1.6.4
-URL = https://github.com/nebula-gg/nebula-downloads/releases/download/win-1.6.4.0/nebula-setup.exe
+URL = https://github.com/nebula-gg/nebula-downloads/releases/download/win-1.6.4/nebula-setup.exe
 Size = 73109384
 ReleaseDate = 15/12/2026
 MD5 = 58638762815559e27af3df8682eb46bc
